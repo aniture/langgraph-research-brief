@@ -9,3 +9,6 @@ __pycache__/
 *.sqlite3
 *.marker
 .DS_Store
+*.db-shm
+*.db-wal
+*.db-journal
